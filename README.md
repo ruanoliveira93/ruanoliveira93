@@ -24,7 +24,6 @@ Construo aplicações web de ponta a ponta, da interface à API, com **JavaScrip
 **Ferramentas:** Git · GitHub · Linux · Windows · Vitest
 
 <div>
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=ruanoliveira93&show_icons=true&theme=shadow_red&include_all_commits=true" alt="Estatísticas do GitHub de Ruan Oliveira"/>
   <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ruanoliveira93&layout=compact&langs_count=6&theme=shadow_red&hide=html" alt="Linguagens mais usadas por Ruan Oliveira"/>
 </div>
 
