@@ -1,4 +1,4 @@
-# Ruan Oliveira — Desenvolvedor Full Stack Júnior
+# Ruan W. Oliveira — Desenvolvedor Full Stack Júnior
 
 Construo aplicações web de ponta a ponta, da interface à API, com **JavaScript, TypeScript, React, Node.js e Python**. Estudante de Análise e Desenvolvimento de Sistemas na Estácio (formatura em 2027), com formação em Desenvolvimento Web Full Stack e estudos contínuos em IA aplicada.
 
@@ -24,7 +24,7 @@ Construo aplicações web de ponta a ponta, da interface à API, com **JavaScrip
 **Ferramentas:** Git · GitHub · Linux · Windows · Vitest
 
 <div>
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ruanoliveira93&layout=compact&langs_count=6&theme=shadow_red&hide=html" alt="Linguagens mais usadas por Ruan Oliveira"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ruanoliveira93&layout=compact&langs_count=6&theme=shadow_red&hide=html" alt="Linguagens mais usadas por Ruan W. Oliveira"/>
 </div>
 
 <img style="width: 100%;" src="https://picfiles.alphacoders.com/401/401894.png" alt="Eclipse de Berserk"/>
